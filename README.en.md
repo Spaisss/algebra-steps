@@ -4,7 +4,6 @@
 
 **[Open the demo](https://spaisss.github.io/algebra-steps/)**
 
-> **About authorship.** The idea, the requirements and the testing of the site are mine. The code, tests and texts were written by AI (Claude) at my request. I am still learning to program.
 
 Solves calculations and equations and studies functions, showing every step with animation. It runs entirely in the browser, with no server. The interface is available in Russian and English.
 
