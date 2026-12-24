@@ -2,6 +2,8 @@
 
 [Русский](README.md) | English
 
+**[Open the demo](https://spaisss.github.io/algebra-steps/)**
+
 Solves calculations and equations and studies functions, showing every step with animation. It runs entirely in the browser, with no server. The interface is available in Russian and English.
 
 ## Calculate
@@ -38,3 +40,7 @@ The easiest way is to download the ready-made [algebra-steps.html](algebra-steps
 - `src/engine`: expression tree, parser, rules, solver, derivatives (`diff.ts`) and function analysis (`analyze.ts`). Every symbol keeps a permanent id, which the animation relies on.
 - `src/ui`: tabs, graph (`Graph.tsx`), player and the transition between steps (`flip.ts`).
 - `src/i18n.ts`: `tr('по-русски', 'in English')`.
+
+## License
+
+[MIT](LICENSE). Licenses of the bundled libraries: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
